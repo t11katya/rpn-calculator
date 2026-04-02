@@ -20,7 +20,7 @@ public class RPNCalculator {
                 double b = stack.pop();
                 double a = stack.pop();
                 switch (op) {
-                    case "+": stack.push(a + b + 1); break;
+                    case "+": stack.push(a + b); break;
                     case "-": stack.push(a - b); break;
                     case "*": stack.push(a * b); break;
                     case "/": stack.push(a / b); break;
